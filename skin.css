@@ -121,42 +121,60 @@ html[data-density="extra-compact"] body[data-theme-skin="l4kr-slate"] {
   --density-sidebar-py: 2px;
 }
 
-html[data-density="extra-compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .relative.mt-2:has(> button[aria-expanded]) {
-  margin-top: .375rem;
-  padding-top: .5rem;
-  padding-bottom: .125rem;
-}
-
 html[data-density="compact"] body[data-theme-skin="l4kr-slate"] {
   --density-sidebar-py: 4px;
-}
-
-html[data-density="compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .relative.mt-2:has(> button[aria-expanded]) {
-  margin-top: .5rem;
-  padding-top: .625rem;
-  padding-bottom: .25rem;
 }
 
 html[data-density^="regular"] body[data-theme-skin="l4kr-slate"] {
   --density-sidebar-py: 6px;
 }
 
-html[data-density^="regular"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .relative.mt-2:has(> button[aria-expanded]) {
-  margin-top: .75rem;
-  padding-top: .875rem;
-  padding-bottom: .375rem;
-}
-
 html[data-density="comfortable"] body[data-theme-skin="l4kr-slate"] {
   --density-sidebar-py: 8px;
 }
 
-html[data-density="comfortable"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .relative.mt-2:has(> button[aria-expanded]) {
-  margin-top: 1rem;
-  padding-top: 1.125rem;
-  padding-bottom: .5rem;
-}
-
 html:is([data-density^="regular"], [data-density="comfortable"]) body[data-theme-skin="l4kr-slate"] [data-side-pane] [data-folder-row] {
   font-size: .875rem;
+}
+
+body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]) {
+  margin-top: .375rem;
+  padding-block: var(--density-sidebar-py);
+  border-radius: .5rem;
+}
+
+body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]):hover {
+  background-color: var(--color-slate-hover);
+}
+
+html[data-density="extra-compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2 {
+  margin-top: .75rem;
+}
+
+html[data-density="extra-compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2::before {
+  top: -.375rem;
+}
+
+html[data-density="compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2 {
+  margin-top: .875rem;
+}
+
+html[data-density="compact"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2::before {
+  top: -.375rem;
+}
+
+html[data-density^="regular"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2 {
+  margin-top: 1.25rem;
+}
+
+html[data-density^="regular"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2::before {
+  top: -.5rem;
+}
+
+html[data-density="comfortable"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2 {
+  margin-top: 1.625rem;
+}
+
+html[data-density="comfortable"] body[data-theme-skin="l4kr-slate"] [data-side-pane] .pb-1.select-none:has(> button[aria-expanded]).relative.mt-2::before {
+  top: -.625rem;
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-12-28)
+
+- The highlight on a section's heading is the size of a folder row, with its label in the middle.
+
 ## 1.1.0 (2026-12-28)
 
 First release from this repository.
