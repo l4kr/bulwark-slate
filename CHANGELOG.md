@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 (2027-01-01)
+
+- Nothing changes in Bulwark. The repository now releases under the id `slate`.
+
 ## 1.1.1 (2026-12-28)
 
 - The highlight on a section's heading is the size of a folder row, with its label in the middle.

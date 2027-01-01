@@ -1,7 +1,7 @@
 {
-  "id": "l4kr-slate",
+  "id": "slate",
   "name": "Slate",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "l4kr",
   "description": "Cool greys with rounded panes on a darker frame. The sender leads each row, and folder icons keep their colours.",
   "type": "theme",
